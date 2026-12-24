@@ -1,0 +1,5 @@
+Course Management
+
+Course ID: 101
+Course Name: Data Science
+Course Duration: 6 Months
